@@ -1,3 +1,3 @@
 # About the project
 
-EED's assignment.
+Proyecto de EED que vale nota
